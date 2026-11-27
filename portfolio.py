@@ -6,10 +6,12 @@ st.title("Nayyab Faisal")
 st.subheader("Aspiring CS, AI & Engineering Undergraduate | IBM & HackerRank Certified")
 st.write("Building practical Machine Learning, Cybersecurity, and Cyber-Physical Systems from Wah Cantt, Pakistan.")
 
-col1, col2 = st.columns(2)
+col1, col2, col3 = st.columns(3)
 with col1:
-    st.link_button("⚡ Launch Live AI Microgrid App", "https://edge-ai-smart-solar-microgrid-autonomous-load-balancer-bewrkr6.streamlit.app/", type="primary")
+    st.link_button("⚡ Live AI Microgrid App", "https://edge-ai-smart-solar-microgrid-autonomous-load-balancer-bewrkr6.streamlit.app/", type="primary")
 with col2:
+    st.link_button("🔋 Live Smart BMS App", "https://ai-smart-bms-charging-predictor-ixudssaqt27j42yvsxsudw.streamlit.app/")
+with col3:
     st.link_button("💻 GitHub Profile", "https://github.com/Nayyab-018")
 
 st.divider()
@@ -28,47 +30,55 @@ with row0_c1:
     st.link_button("View Repository", "https://github.com/Nayyab-018/Edge-AI-Smart-Solar-Microgrid-Autonomous-Load-Balancer")
 
 with row0_c2:
+    st.subheader("🔋 AI Smart Battery Management System (BMS)")
+    st.write(
+        "End-to-end Smart BMS combining Arduino Uno C++ CC-CV charging and 10kΩ NTC thermistor thermal "
+        "throttling (>42.0°C) with a Random Forest Regressor trained on 4,000 physics-informed cycles."
+    )
+    st.link_button("Live BMS App", "https://ai-smart-bms-charging-predictor-ixudssaqt27j42yvsxsudw.streamlit.app/")
+    st.link_button("View Repository", "https://github.com/Nayyab-018/AI-Smart-BMS-Charging-Predictor")
+
+row1_c1, row1_c2 = st.columns(2)
+with row1_c1:
     st.subheader("🛡️ AI Phishing Detector & IoT Alert")
     st.write(
         "Random Forest classifier (97.42% benchmark accuracy on 11,055 URLs) paired with an Arduino Uno "
         "3D alert circuit (Red/Green LEDs + Piezo Buzzer) and a live Streamlit web app."
     )
-    st.link_button("Live Demo", "https://streamlit.app")
-    st.link_button("View Repository", "https://github.com/AI-Phishing-Detector")
+    st.link_button("Live Phishing Detector", "https://ai-phishing-detector-zmzzh98wj52ty3x2cnhlyy.streamlit.app/")
+    st.link_button("View Repository", "https://github.com/Nayyab-018/AI-Phishing-Detector")
 
-row1_c1, row1_c2 = st.columns(2)
-with row1_c1:
+with row1_c2:
     st.subheader("🧮 Project Euler Mathematical Programming")
     st.write(
         "Algorithmic Python solutions to Project Euler problems emphasizing number theory, combinatorics, "
         "Sieve of Eratosthenes, and O(1) closed-form mathematical optimization."
     )
-    st.link_button("View Repository", "https://github.com/Project-Euler-Math-Solutions")
+    st.link_button("View Repository", "https://github.com/Nayyab-018/Project-Euler-Mathematical-Programming")
 
-with row1_c2:
+row2_c1, row2_c2 = st.columns(2)
+with row2_c1:
     st.subheader("🧠 PyTorch CNN Image Classifier")
     st.write(
         "Custom Convolutional Neural Network built from scratch in PyTorch to classify 70,000 "
         "Fashion-MNIST images across 10 apparel categories."
     )
-    st.link_button("View Repository", "https://github.com/PyTorch-CNN-Image-Classifier")
+    st.link_button("View Repository", "https://github.com/Nayyab-018/PyTorch-CNN-Image-Classifier")
 
-row2_c1, row2_c2 = st.columns(2)
-with row2_c1:
+with row2_c2:
     st.subheader("⚽ AI in Soccer Match Analytics")
     st.write(
         "Zero-dependency trend tracker and Real Madrid ML match predictor built with Pandas, "
         "Matplotlib, and Scikit-Learn using Expected Goals (xG) and rolling metrics."
     )
-    st.link_button("View Repository", "https://github.com/AI-in-Soccer-Analysis")
+    st.link_button("View Repository", "https://github.com/Nayyab-018/AI-in-Soccer-Analysis")
 
-with row2_c2:
-    st.subheader("🐍 Python Mini-Projects & Automation")
-    st.write(
-        "Collection of practical Python automation and logic projects, including a Smart Battery Health "
-        "Charging Assistant and a Cyber-Vault Security Cracker."
-    )
-    st.link_button("View Repository", "https://github.com/Python-Mini-Projects")
+st.subheader("🐍 Python Mini-Projects & Automation")
+st.write(
+    "Collection of practical Python automation and logic projects, including a Smart Battery Health "
+    "Charging Assistant and a Cyber-Vault Security Cracker."
+)
+st.link_button("View Repository", "https://github.com/Nayyab-018/Python-Mini-Projects")
 
 st.divider()
 st.header("Academic Excellence (FBISE Islamabad)")
@@ -77,6 +87,7 @@ st.info("**Secondary School Certificate (Science Group):** Grade A1 — 1001 / 1
 
 st.header("Verified Technical & Coding Credentials (2026)")
 st.markdown("""
+- **Problem Solving (Intermediate) Skill Certification** — HackerRank Verified (`ID: 6052B694565D` | Earned Nov 21, 2026 | [Verify Certificate](https://hackerrank.com))
 - **Problem Solving (Basic) Skill Certification** — HackerRank Verified (`ID: 2132C26CA07A` | [Verify Certificate](https://www.hackerrank.com/certificates/2132c26ca07a))
 - **Python (Basic) Skill Certification** — HackerRank Verified (`ID: FCB6EE2D3152` | [Verify Certificate](https://www.hackerrank.com/certificates/fcb6ee2d3152))
 - **Getting Started with Generative AI** — IBM SkillsBuild (Credly Verified)
