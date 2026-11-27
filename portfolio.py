@@ -8,15 +8,26 @@ st.write("Building practical Machine Learning, Cybersecurity, and Cyber-Physical
 
 col1, col2 = st.columns(2)
 with col1:
-    st.link_button("🚀 Launch Live AI Phishing App", "https://streamlit.app", type="primary")
+    st.link_button("⚡ Launch Live AI Microgrid App", "https://edge-ai-smart-solar-microgrid-autonomous-load-balancer-bewrkr6.streamlit.app/", type="primary")
 with col2:
-    st.link_button("💻 GitHub Profile", "https://github.com")
+    st.link_button("💻 GitHub Profile", "https://github.com/Nayyab-018")
 
 st.divider()
 st.header("Featured Projects")
 
-row1_c1, row1_c2 = st.columns(2)
-with row1_c1:
+row0_c1, row0_c2 = st.columns(2)
+with row0_c1:
+    st.subheader("⚡ Edge-AI Smart Solar Microgrid & Load Balancer")
+    st.write(
+        "Hardware-in-the-loop (HIL) cyber-physical system combining ATmega328P embedded C++ priority "
+        "load-shedding firmware with a Random Forest grid-state classifier, Arrhenius battery degradation "
+        "regressor, and constrained greedy power scheduler."
+    )
+    st.link_button("Live AI Dashboard", "https://edge-ai-smart-solar-microgrid-autonomous-load-balancer-bewrkr6.streamlit.app/")
+    st.link_button("Live Wokwi Circuit", "https://wokwi.com/projects/481758745417832449")
+    st.link_button("View Repository", "https://github.com/Nayyab-018/Edge-AI-Smart-Solar-Microgrid-Autonomous-Load-Balancer")
+
+with row0_c2:
     st.subheader("🛡️ AI Phishing Detector & IoT Alert")
     st.write(
         "Random Forest classifier (97.42% benchmark accuracy on 11,055 URLs) paired with an Arduino Uno "
@@ -25,7 +36,8 @@ with row1_c1:
     st.link_button("Live Demo", "https://streamlit.app")
     st.link_button("View Repository", "https://github.com/AI-Phishing-Detector")
 
-with row1_c2:
+row1_c1, row1_c2 = st.columns(2)
+with row1_c1:
     st.subheader("🧮 Project Euler Mathematical Programming")
     st.write(
         "Algorithmic Python solutions to Project Euler problems emphasizing number theory, combinatorics, "
@@ -33,8 +45,7 @@ with row1_c2:
     )
     st.link_button("View Repository", "https://github.com/Project-Euler-Math-Solutions")
 
-row2_c1, row2_c2 = st.columns(2)
-with row2_c1:
+with row1_c2:
     st.subheader("🧠 PyTorch CNN Image Classifier")
     st.write(
         "Custom Convolutional Neural Network built from scratch in PyTorch to classify 70,000 "
@@ -42,7 +53,8 @@ with row2_c1:
     )
     st.link_button("View Repository", "https://github.com/PyTorch-CNN-Image-Classifier")
 
-with row2_c2:
+row2_c1, row2_c2 = st.columns(2)
+with row2_c1:
     st.subheader("⚽ AI in Soccer Match Analytics")
     st.write(
         "Zero-dependency trend tracker and Real Madrid ML match predictor built with Pandas, "
@@ -50,12 +62,13 @@ with row2_c2:
     )
     st.link_button("View Repository", "https://github.com/AI-in-Soccer-Analysis")
 
-st.subheader("🐍 Python Mini-Projects & Automation")
-st.write(
-    "Collection of practical Python automation and logic projects, including a Smart Battery Health "
-    "Charging Assistant and a Cyber-Vault Security Cracker."
-)
-st.link_button("View Repository", "https://github.com/Python-Mini-Projects")
+with row2_c2:
+    st.subheader("🐍 Python Mini-Projects & Automation")
+    st.write(
+        "Collection of practical Python automation and logic projects, including a Smart Battery Health "
+        "Charging Assistant and a Cyber-Vault Security Cracker."
+    )
+    st.link_button("View Repository", "https://github.com/Python-Mini-Projects")
 
 st.divider()
 st.header("Academic Excellence (FBISE Islamabad)")
