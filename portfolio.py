@@ -4,18 +4,41 @@ st.set_page_config(page_title="Nayyab Faisal | Portfolio", page_icon="🎓", lay
 
 st.title("Nayyab Faisal")
 st.subheader("Aspiring CS, AI & Engineering Undergraduate | IBM & HackerRank Certified")
-st.write("Building practical Machine Learning, Cybersecurity, and Cyber-Physical Systems from Wah Cantt, Pakistan.")
+st.write("Building practical Edge-AI, Semiconductor Inspection, Cybersecurity, and Cyber-Physical Systems from Wah Cantt, Pakistan.")
 
-col1, col2, col3 = st.columns(3)
+col1, col2, col3, col4 = st.columns(4)
 with col1:
-    st.link_button("⚡ Live AI Microgrid App", "https://edge-ai-smart-solar-microgrid-autonomous-load-balancer-bewrkr6.streamlit.app/", type="primary")
+    st.link_button("🔬 Live Edge-WaferNet App", "https://edge-wafernet-6vxer4lhdge1ztcp2hcpc1.streamlit.app/", type="primary")
 with col2:
-    st.link_button("🔋 Live Smart BMS App", "https://ai-smart-bms-charging-predictor-ixudssaqt27j42yvsxsudw.streamlit.app/")
+    st.link_button("🇰🇷 Live K-EdgeAssist App", "https://k-edgeassist-bfknsapfxtdi5jef9qbjxi.streamlit.app/")
 with col3:
+    st.link_button("⚡ Live AI Microgrid App", "https://edge-ai-smart-solar-microgrid-autonomous-load-balancer-bewrkr6.streamlit.app/")
+with col4:
     st.link_button("💻 GitHub Profile", "https://github.com/Nayyab-018")
 
 st.divider()
 st.header("Featured Projects")
+
+top_c1, top_c2 = st.columns(2)
+with top_c1:
+    st.subheader("🔬 Edge-WaferNet: Semiconductor Wafer Defect Detector")
+    st.write(
+        "Ultra-compact Depthwise-Separable CNN (13,769 parameters | 34.03 KB) trained on 29,519 balanced "
+        "64×64 silicon wafer maps (WM-811K dataset) across 9 fabrication defect classes, featuring standalone "
+        "ONNX C++ benchmarking (0.0395 ms/wafer) and Grad-CAM spatial defect localization."
+    )
+    st.link_button("Live Wafer Inspector", "https://edge-wafernet-6vxer4lhdge1ztcp2hcpc1.streamlit.app/")
+    st.link_button("View Repository", "https://github.com/Nayyab-018/Edge-WaferNet")
+
+with top_c2:
+    st.subheader("🇰🇷 K-EdgeAssist: Quantized Korean–English Assistant")
+    st.write(
+        "Edge-optimized Korean-to-English speech recognition and neural machine translation pipeline pairing "
+        "INT8-quantized CTranslate2 Whisper-tiny ASR with MarianMT and a semiconductor domain terminology "
+        "post-processor for CPU edge execution."
+    )
+    st.link_button("Live K-EdgeAssist App", "https://k-edgeassist-bfknsapfxtdi5jef9qbjxi.streamlit.app/")
+    st.link_button("View Repository", "https://github.com/Nayyab-018/K-EdgeAssist")
 
 row0_c1, row0_c2 = st.columns(2)
 with row0_c1:
@@ -87,6 +110,7 @@ st.info("**Secondary School Certificate (Science Group):** Grade A1 — 1001 / 1
 
 st.header("Verified Technical & Coding Credentials (2026)")
 st.markdown("""
+- **Sungkyunkwan University (SKKU — K-MOOC):** Korean Language Beginner Course (In Progress)
 - **Problem Solving (Intermediate) Skill Certification** — HackerRank Verified (`ID: 6052B694565D` | Earned Nov 21, 2026 | [Verify Certificate](https://hackerrank.com))
 - **Problem Solving (Basic) Skill Certification** — HackerRank Verified (`ID: 2132C26CA07A` | [Verify Certificate](https://www.hackerrank.com/certificates/2132c26ca07a))
 - **Python (Basic) Skill Certification** — HackerRank Verified (`ID: FCB6EE2D3152` | [Verify Certificate](https://www.hackerrank.com/certificates/fcb6ee2d3152))
